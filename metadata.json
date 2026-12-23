@@ -1,0 +1,6 @@
+{
+  "name": "Liturgia Católica",
+  "description": "Leituras diárias da Igreja Católica no Brasil (CNBB) com cores litúrgicas dinâmicas, modo missa, leitura offline e calendário litúrgico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

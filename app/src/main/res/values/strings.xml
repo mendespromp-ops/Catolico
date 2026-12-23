@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">Liturgia Católica</string>
+
+    <!-- Navegação -->
+    <string name="nav_hoje">Hoje</string>
+    <string name="nav_calendario">Calendário</string>
+    <string name="nav_salvos">Orações</string>
+    <string name="nav_ajustes">Ajustes</string>
+
+    <!-- Cabeçalho e Datas -->
+    <string name="acao_dia_anterior">Dia anterior</string>
+    <string name="acao_proximo_dia">Próximo dia</string>
+    <string name="acao_voltar_hoje">Hoje</string>
+    <string name="acao_ajustes_leitura">Configurações de leitura</string>
+    <string name="acao_salvar_liturgia">Salvar liturgia</string>
+    <string name="acao_remover_salvo">Remover dos salvos</string>
+    <string name="acao_compartilhar">Compartilhar</string>
+    <string name="acao_tentar_novamente">Tentar novamente</string>
+    <string name="acao_atualizar">Sincronizar</string>
+    <string name="acao_fechar">Fechar</string>
+    <string name="acao_sair_modo_leitura">Mostrar controles</string>
+    <string name="acao_entrar_modo_leitura">Modo leitura</string>
+    <string name="acao_ler_liturgia">Abrir liturgia</string>
+
+    <!-- Cores Litúrgicas -->
+    <string name="cor_verde">Verde</string>
+    <string name="cor_roxo">Roxo</string>
+    <string name="cor_branco">Branco</string>
+    <string name="cor_vermelho">Vermelho</string>
+    <string name="cor_rosa">Rosa</string>
+
+    <!-- Partes da Liturgia -->
+    <string name="parte_todas">Contínua</string>
+    <string name="parte_primeira">1ª Leitura</string>
+    <string name="parte_salmo">Salmo</string>
+    <string name="parte_segunda">2ª Leitura</string>
+    <string name="parte_evangelho">Evangelho</string>
+    <string name="parte_oracoes">Orações</string>
+
+    <!-- Respostas litúrgicas (Modo Missa) -->
+    <string name="resp_palavra_senhor">Palavra do Senhor.</string>
+    <string name="resp_gracas_deus">— Graças a Deus.</string>
+    <string name="resp_palavra_salvacao">Palavra da Salvação.</string>
+    <string name="resp_gloria_senhor">— Glória a vós, Senhor.</string>
+    <string name="resp_aleluia_intro">Aleluia, aleluia, aleluia.</string>
+    <string name="resp_evangelho_intro">— Glória a vós, Senhor.</string>
+    <string name="label_refrao">R.</string>
+    <string name="label_oracao_coleta">Oração da Coleta</string>
+    <string name="label_oracao_oferendas">Sobre as Oferendas</string>
+    <string name="label_oracao_comunhao">Depois da Comunhão</string>
+    <string name="label_antifona_entrada">Antífona de Entrada</string>
+    <string name="label_antifona_comunhao">Antífona da Comunhão</string>
+
+    <!-- Estados e banners -->
+    <string name="estado_carregando">Carregando a liturgia do dia…</string>
+    <string name="estado_erro_titulo">Não foi possível carregar a liturgia</string>
+    <string name="estado_erro_detalhe">Verifique sua conexão com a internet ou tente novamente em instantes.</string>
+    <string name="banner_offline_cache">Modo offline · última sincronização em %1$s</string>
+    <string name="banner_edicao_referencia">Fonte: Liturgia Diária — Calendário Romano / CNBB</string>
+    <string name="aviso_demo_fallback">Exibindo acervo local de contingência. Toque em sincronizar quando estiver conectado.</string>
+
+    <!-- Bottom Sheet de Leitura -->
+    <string name="sheet_leitura_titulo">Aparência e Leitura</string>
+    <string name="sheet_tema">Tema de leitura</string>
+    <string name="tema_claro">Claro</string>
+    <string name="tema_sepia">Sépia</string>
+    <string name="tema_escuro">Escuro</string>
+    <string name="sheet_tamanho_fonte">Tamanho da fonte</string>
+    <string name="sheet_espacamento">Espaçamento entre linhas</string>
+    <string name="sheet_modo_missa">Modo Missa</string>
+    <string name="sheet_modo_missa_desc">Destaca respostas da assembleia em negrito e cor litúrgica</string>
+    <string name="sheet_modo_leitura">Modo Leitura</string>
+    <string name="sheet_modo_leitura_desc">Oculta barras de navegação para leitura sem distrações</string>
+    <string name="sheet_rolagem_continua">Rolagem contínua</string>
+    <string name="sheet_rolagem_continua_desc">Exibe todas as partes da celebração em sequência</string>
+
+    <!-- Calendário -->
+    <string name="calendario_titulo">Calendário Litúrgico</string>
+    <string name="calendario_mes_anterior">Mês anterior</string>
+    <string name="calendario_proximo_mes">Próximo mês</string>
+    <string name="calendario_legenda_titulo">Cores litúrgicas</string>
+    <string name="calendario_verde_desc">Tempo Comum</string>
+    <string name="calendario_roxo_desc">Advento, Quaresma e Penitência</string>
+    <string name="calendario_branco_desc">Natal, Páscoa, Festas e Solenidades</string>
+    <string name="calendario_vermelho_desc">Ramos, Sexta Santa, Pentecostes e Mártires</string>
+    <string name="calendario_rosa_desc">Gaudete e Laetare</string>
+    <string name="calendario_cache_disponivel">Salvo offline</string>
+
+    <!-- Orações e Salvos -->
+    <string name="salvos_titulo">Orações &amp; Salvos</string>
+    <string name="salvos_aba_oracoes">Orações</string>
+    <string name="salvos_aba_salvos">Salvos</string>
+    <string name="salvos_vazio_titulo">Nenhuma liturgia salva ainda</string>
+    <string name="salvos_vazio_desc">Toque no marcador na tela de leitura para guardar um dia para meditação offline.</string>
+
+    <!-- Ajustes -->
+    <string name="ajustes_titulo">Ajustes</string>
+    <string name="ajustes_sincronizacao">Sincronização Offline</string>
+    <string name="ajustes_prefetch">Pré-carregar dia seguinte</string>
+    <string name="ajustes_prefetch_desc">Baixa automaticamente a liturgia do próximo dia em Wi-Fi ou rede leve</string>
+    <string name="ajustes_sincronizar_agora">Sincronizar próximos 3 dias</string>
+    <string name="ajustes_sincronizado_ok">Liturgias atualizadas para leitura offline.</string>
+    <string name="ajustes_cache_info">%1$d dias disponíveis em cache local</string>
+    <string name="ajustes_limpar_cache">Limpar cache antigo</string>
+    <string name="ajustes_sobre_titulo">Fonte e Direitos Autorais</string>
+    <string name="ajustes_aviso_legal">Os textos litúrgicos oficiais em português no Brasil são propriedade intelectual da Conferência Nacional dos Bispos do Brasil (CNBB) e requerem aprovação eclesiástica. Este aplicativo separa a interface e os metadados de navegação dos textos sincronizados remotamente, permitindo atualização da edição vigente sem necessidade de nova versão na loja.</string>
+    <string name="ajustes_versao">Edição do aplicativo</string>
+    <string name="ajustes_fonte_api">Fonte de sincronização remota</string>
+    <string name="ajustes_fonte_api_valor">Feed JSON Liturgia Diária (Brasil)</string>
+    <string name="ajustes_fonte_status">Armazenamento offline-first (Room + DataStore + WorkManager)</string>
+</resources>
